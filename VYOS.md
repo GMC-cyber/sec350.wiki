@@ -2,7 +2,6 @@ basic commands
 
 ```
 configure
-
 commit
 
 save
