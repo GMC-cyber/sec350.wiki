@@ -51,7 +51,12 @@ set service dns forwarding system
 
 ```
 
-adding user/password 
+adding user/password
+ 
+```
+set system login user <username> authentication plaintext-password <new_password>
+```
+
 <img width="1620" height="714" alt="image" src="https://github.com/user-attachments/assets/d4906b45-81f4-4115-9cca-c23153ce5836" />
 
 
