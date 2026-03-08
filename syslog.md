@@ -6,6 +6,11 @@ uncomment the 4 comm lines
 
 <img width="1605" height="1005" alt="image" src="https://github.com/user-attachments/assets/7f3ad52e-2542-411d-8249-4c3ac2b7ae88" />
 
+or add a drop in .conf file in /etc/rsyslog.d/
+
+<img width="1384" height="417" alt="image" src="https://github.com/user-attachments/assets/c9c7410c-cde8-424e-8a4a-9e0caf2f0f88" />
+
+
 
 web01
 
