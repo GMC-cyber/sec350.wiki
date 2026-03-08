@@ -15,6 +15,11 @@ add
 
 <img width="584" height="143" alt="image" src="https://github.com/user-attachments/assets/c09297e6-d3ee-4b81-98d7-a2fcd30fbc95" />
 
+to add login logs
+
+<img width="671" height="140" alt="image" src="https://github.com/user-attachments/assets/238311a6-b8b4-43f7-8923-859ada89db5c" />
+
+
 
 test 
 
