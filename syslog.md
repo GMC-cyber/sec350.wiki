@@ -39,3 +39,9 @@ read log
 ```
 tail -f /var/log/messages
 ```
+
+fw01
+
+<img width="1227" height="56" alt="image" src="https://github.com/user-attachments/assets/6b6adad3-5def-4cf2-9714-964477b7fba2" />
+
+I had to use host instead of remote
