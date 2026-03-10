@@ -1,3 +1,12 @@
+my 2 vyos boxes are different
+
+<img width="880" height="1009" alt="image" src="https://github.com/user-attachments/assets/0b5c1a23-2132-4871-91c6-1dcc96a2e649" />
+
+<img width="891" height="716" alt="image" src="https://github.com/user-attachments/assets/8ce5adcc-f0bb-480d-a05d-d946bac7bc9c" />
+
+
+
+
 basic commands
 
 ```
