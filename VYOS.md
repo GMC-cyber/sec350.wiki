@@ -69,3 +69,90 @@ set system login user <username> authentication plaintext-password <new_password
 <img width="1620" height="714" alt="image" src="https://github.com/user-attachments/assets/d4906b45-81f4-4115-9cca-c23153ce5836" />
 
 
+Configuring RIP
+
+on fw01
+
+```
+set protocols rip interface eth1
+set protocols rip network 172.16.50.0/29
+```
+
+on fw-mgmt
+
+```
+set protocols rip interface eth0
+set protocols rip network '172.16.200.0/28'
+```
+
+Firewall Zones creation
+
+start with declaring the zone
+
+```
+set firewall zone WAN
+```
+
+add a interface
+
+fw01
+
+```
+set firewall zone WAN interface eth0
+```
+
+fw-mgmt
+
+```
+set firewall zone WAN member interface eth0
+```
+
+Firewalls
+
+add default action 
+
+```
+set firewall ipv4 name WAN-to-DMZ default-action drop
+```
+add logging if firewall is tripped
+
+fw01 not working?
+
+```
+set firewall ipv4 name WAN-to-DMZ enable-default-log
+```
+
+fw-mgmt
+
+```
+set firewall ipv4 name WAN-to-DMZ default-log
+```
+
+adding Firewalls to Zones
+
+```
+set firewall zone WAN from DMZ firewall name DMZ-to-WAN
+```
+
+Firewall Rule creation
+
+you must add a action
+
+```
+set firewall ipv4 name LAN-to-MGMT rule 10 action accept
+```
+then add qualifiers
+
+```
+set firewall ipv4 name LAN-to-MGMT rule 10 destination address 172.16.200.10
+set firewall ipv4 name LAN-to-MGMT rule 10 destination port 1514-1515
+set firewall ipv4 name LAN-to-MGMT rule 10 protocol tcp
+set firewall ipv4 name LAN-to-MGMT rule 20 source address 172.16.150.10
+set firewall ipv4 name MGMT-to-LAN rule 1 state established
+```
+
+Exporting the firewall configurations
+
+```
+show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
+```
