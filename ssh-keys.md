@@ -29,6 +29,6 @@ passwd
 to make the user password less
 
 ```
-sudo passwd -d username
+sudo passwd -d <username>
 passwd -d
 ```
