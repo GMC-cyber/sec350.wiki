@@ -24,3 +24,6 @@ than copy and paste the install commands
 
 <img width="1131" height="721" alt="image" src="https://github.com/user-attachments/assets/5a386e0a-643e-4625-9c48-2a2d59909be1" />
 
+
+if using scp to transfer agent run the frst part of the  command to the && on the download vm then scp then run the second part and the second set of commands.
+   
