@@ -156,3 +156,13 @@ Exporting the firewall configurations
 ```
 show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
 ```
+
+Port Forwarding
+
+```
+set nat destination rule 20 inbound-interface name eth0
+set nat destination rule 20 protocol tcp
+set nat destination rule 20 destination port 22
+set nat destination rule 20 translation address 172.16.50.4
+set nat destination rule 20 translation port 22
+```
