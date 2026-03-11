@@ -13,3 +13,10 @@ copy the key
 ```
 ssh-copy-id -i ~/.ssh/id_rsa.pub [username]@[server-ip-address]
 ```
+
+to make the user password less
+
+```
+sudo passwd -d username
+passwd -d
+```
