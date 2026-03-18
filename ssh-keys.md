@@ -30,5 +30,4 @@ to make the user password less
 
 ```
 sudo passwd -d <username>
-passwd -d
 ```
