@@ -1,4 +1,4 @@
-#fw-mgmt
+# fw-mgmt
 
 fw rules to allow ad
 
@@ -50,7 +50,7 @@ set firewall ipv4 name LAN-to-MGMT rule 180 destination port '49152-65535'
 set firewall ipv4 name LAN-to-MGMT rule 180 protocol 'tcp'
 ```
 
-#dhcp
+# dhcp
 
 new dhcp config
 
